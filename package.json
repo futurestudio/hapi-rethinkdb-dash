@@ -17,7 +17,7 @@
     "joi": "~10.2.2",
     "jsesc": "^2.4.0",
     "lodash": "~4.17.4",
-    "nodemailer": "3.1.5",
+    "nodemailer": "9.0.1",
     "thinky": "~2.3.8",
     "validator": "~7.0.0",
     "vision": "~4.1.1",
